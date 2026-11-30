@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizza Boli's Woodbridge | NY-Style Pizza, Wings & Subs — 1455 Old Bridge Rd</title>
+<meta name="description" content="Pizza Boli's Woodbridge — hand-tossed NY-style pizza, jumbo wings, cheesesteaks and stromboli. Pickup & delivery until midnight. 1455 Old Bridge Rd #103, Woodbridge, VA. Order online or call (703) 492-7575.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ======= HEADER ======= -->
+<header id="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#home" data-go="home" aria-label="Pizza Boli's Woodbridge home">
+      <span class="logo-top">P I Z Z A</span>
+      <span class="logo-main">B<span class="logo-o">O</span>LI'S</span>
+      <span class="logo-loc">WOODBRIDGE</span>
+    </a>
+
+    <nav class="tabs" id="tabs" aria-label="Main">
+      <a href="#home" class="tab active" data-go="home">Home</a>
+      <a href="#menu" class="tab" data-go="menu">Menu</a>
+      <a href="#deals" class="tab" data-go="deals">Deals</a>
+      <a href="#about" class="tab" data-go="about">About</a>
+      <a href="#contact" class="tab" data-go="contact">Find Us</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-ghost header-call" href="tel:+17034927575">
+        <svg viewBox="0 0 24 24" class="ic"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        <span>(703) 492-7575</span>
+      </a>
+      <button class="btn btn-green" id="orderBtn">Order Now</button>
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" class="ic"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.8l.1-.1 1-1.7h7.4c.8 0 1.4-.4 1.7-1l3.6-6.5L19.4 4l-3.6 6.5H8.5L4.3 2H1v2h2l3.6 7.6-1.4 2.4C4.5 15.4 5.4 17 7 17h12v-2H7.2z"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- =================== HOME =================== -->
+<section class="page active" id="page-home">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <div class="status-pill" id="statusPill">
+          <span class="dot"></span><span id="statusText">Checking hours…</span>
+        </div>
+        <h1>Hand-Tossed <span class="accent">NY-Style</span> Pizza.<br>Open 'Til Midnight.</h1>
+        <p class="hero-sub">Fresh dough made daily. Jumbo wings, loaded cheesesteaks and stromboli — pickup or delivery in Woodbridge.</p>
+        <div class="order-toggle" role="group" aria-label="Order type">
+          <button class="ot-btn active" data-ot="pickup">Pickup</button>
+          <button class="ot-btn" data-ot="delivery">Delivery</button>
+        </div>
+        <div class="hero-cta">
+          <button class="btn btn-green btn-lg" id="heroOrder">Start My Order</button>
+          <a class="btn btn-orange btn-lg" href="#menu" data-go="menu">View the Menu</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10:30&nbsp;AM</strong><span>Open daily from</span></div>
+          <div><strong>1&nbsp;AM</strong><span>Latest close (Fri/Sat)</span></div>
+          <div><strong>~35&nbsp;min</strong><span>Avg. delivery</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-hidden="true">
+        <svg class="pizza-svg" viewBox="0 0 400 400">
+          <circle cx="200" cy="200" r="190" fill="#C98A3B"/>
+          <circle cx="200" cy="200" r="172" fill="#E8A94E"/>
+          <circle cx="200" cy="200" r="150" fill="#F5C86A"/>
+          <circle cx="200" cy="200" r="146" fill="#FBE08C"/>
+          <g fill="#C4372B">
+            <circle cx="150" cy="140" r="26"/><circle cx="245" cy="125" r="22"/>
+            <circle cx="285" cy="215" r="26"/><circle cx="205" cy="270" r="24"/>
+            <circle cx="120" cy="235" r="21"/><circle cx="160" cy="190" r="18"/>
+            <circle cx="255" cy="300" r="17"/><circle cx="90" cy="175" r="16"/>
+          </g>
+          <g fill="#2E6B34">
+            <path d="M175 95c14-6 28-4 36 6-10 10-26 10-36-6z"/>
+            <path d="M300 165c-14-4-26 2-30 14 12 8 26 2 30-14z"/>
+            <path d="M110 300c12-8 26-8 34 2-10 10-26 8-34-2z"/>
+          </g>
+        </svg>
+        <div class="float-tag tag-1">Fresh Dough Daily · NY-Style</div>
+        <div class="float-tag tag-2">Jumbo Wings · 6 / 9 / 12 pc</div>
+      </div>
+    </div>
+    <div class="hero-strip">
+      <div class="strip-track">
+        <span>★ NY-Style Hand-Tossed</span><span>★ Open 7 Days 'Til Midnight</span><span>★ Delivery ~35 Min</span><span>★ Fresh Dough Daily</span><span>★ Jumbo Wings</span><span>★ Halal Options</span>
+        <span>★ NY-Style Hand-Tossed</span><span>★ Open 7 Days 'Til Midnight</span><span>★ Delivery ~35 Min</span><span>★ Fresh Dough Daily</span><span>★ Jumbo Wings</span><span>★ Halal Options</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Featured specials -->
+  <div class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Tonight's Lineup</h2>
+        <p>The favorites Woodbridge keeps coming back for.</p>
+      </div>
+      <div class="feat-grid">
+        <a class="feat-card reveal" href="#menu" data-go="menu">
+          <div class="feat-icon pizza-ic"></div>
+          <h3>The Meal Buster</h3>
+          <p>Pepperoni, sausage, mushrooms, onions, peppers &amp; olives. Feeds the whole table.</p>
+          <span class="feat-link">See pizza &rarr;</span>
+        </a>
+        <a class="feat-card reveal" href="#menu" data-go="menu">
+          <div class="feat-icon wings-ic"></div>
+          <h3>Jumbo Wings</h3>
+          <p>6, 9 or 12 pieces tossed in your sauce. Cattlemen's &amp; Frank's, ranch on the side.</p>
+          <span class="feat-link">Wing's World &rarr;</span>
+        </a>
+        <a class="feat-card reveal" href="#deals" data-go="deals">
+          <div class="feat-icon deal-ic"></div>
+          <h3>2 Large 1-Topping &mdash; $20</h3>
+          <p>The deal that built this place. Two larges, twenty bucks, no questions.</p>
+          <span class="feat-link">All deals &rarr;</span>
+        </a>
+        <a class="feat-card reveal" href="#menu" data-go="menu">
+          <div class="feat-icon sub-ic"></div>
+          <h3>Cheesesteaks &amp; Subs</h3>
+          <p>8" half or 12" whole — Philly-style, chicken parm, meatball and more.</p>
+          <span class="feat-link">Sub shop &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why -->
+  <div class="section dark">
+    <div class="wrap">
+      <div class="sec-head light reveal">
+        <h2>Why Woodbridge Orders Here</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why reveal"><div class="why-n">01</div><h3>Open Late, Really</h3><p>Midnight every night, 1 AM Fridays and Saturdays. When everything else is closed, we're in the oven.</p></div>
+        <div class="why reveal"><div class="why-n">02</div><h3>Dough Made Daily</h3><p>Fresh, never-frozen dough basted by hand. NY-style crust with the fold and the char.</p></div>
+        <div class="why reveal"><div class="why-n">03</div><h3>Delivery in ~35 Min</h3><p>Order straight from our site for pickup or delivery — no-contact delivery available on request.</p></div>
+        <div class="why reveal"><div class="why-n">04</div><h3>Everything Menu</h3><p>Pizza, wings, stromboli, subs, wraps, rice platters, pasta, salads and desserts. One order, everyone's happy.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimonials -->
+  <div class="section">
+    <div class="wrap t-wrap">
+      <div class="sec-head reveal">
+        <h2>What Neighbors Say</h2>
+      </div>
+      <div class="t-card reveal" id="tCard">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote" id="tQuote">“Best wings in Woodbridge, and the Meal Buster is exactly that.”</p>
+        <p class="t-name" id="tName">— Marcus T.</p>
+      </div>
+      <div class="t-dots" id="tDots"></div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-band">
+    <div class="wrap cta-inner reveal">
+      <h2>Dinner is one tap away.</h2>
+      <p>Order online for pickup or delivery, or call it in old-school.</p>
+      <div class="hero-cta center">
+        <button class="btn btn-orange btn-lg" id="ctaOrder">Order Online</button>
+        <a class="btn btn-cream btn-lg" href="tel:+17034927575">Call (703) 492-7575</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- =================== MENU =================== -->
+<section class="page" id="page-menu">
+  <div class="sub-hero">
+    <div class="wrap">
+      <h1>The Menu</h1>
+      <p>Build your cart here, then finish checkout on our official ordering site — pickup or delivery.</p>
+      <div class="chips" id="chips"></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="menu-grid" id="menuGrid"></div>
+    <p class="menu-note">Prices shown are typical menu prices. Gluten-free crust (12") and halal options available — ask when ordering.</p>
+  </div>
+</section>
+
+<!-- =================== DEALS =================== -->
+<section class="page" id="page-deals">
+  <div class="sub-hero deals-hero">
+    <div class="wrap">
+      <h1>Deals Worth Calling About</h1>
+      <p>Real specials, straight from the store. Mention them when you order.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="deals-grid" id="dealsGrid"></div>
+    <div class="deal-fine">
+      <p>Specials are subject to the store's current menu. Tax not included. Deals apply to the Woodbridge – Old Bridge Rd location.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =================== ABOUT =================== -->
+<section class="page" id="page-about">
+  <div class="sub-hero">
+    <div class="wrap">
+      <h1>About Pizza Boli's Woodbridge</h1>
+      <p>The neighborhood pizza joint inside Yarbrough Business Park — big pies, bigger flavor.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <h2>Down-to-earth. Over-the-top pizza.</h2>
+        <p>Pizza Boli's started as a small Italian pizza shop and grew into a DMV favorite by doing one thing well: hand-tossed, NY-style pizza made from fresh, never-frozen dough. The Woodbridge location on Old Bridge Rd brings the whole menu to Prince William County — jumbo wings, loaded cheesesteaks, stromboli folded by hand, rice platters, pasta and desserts.</p>
+        <p>We're open late every single night because soccer games run long, offices work late, and nobody should eat sad pizza. Order online, call ahead, or walk up to the counter — there's plenty of parking and a wheelchair-accessible entrance.</p>
+        <div class="badge-row">
+          <span class="badge">Delivery</span>
+          <span class="badge">Takeout</span>
+          <span class="badge">Dine-In</span>
+          <span class="badge">Vegetarian Options</span>
+          <span class="badge">Gluten-Free Crust</span>
+          <span class="badge">Halal Options</span>
+        </div>
+      </div>
+      <div class="about-art reveal" aria-hidden="true">
+        <div class="art-tile t-a"><span>19"</span><em>XL pies</em></div>
+        <div class="art-tile t-b"><span>20+</span><em>signature pizzas</em></div>
+        <div class="art-tile t-c"><span>12</span><em>wing sauces</em></div>
+        <div class="art-tile t-d"><span>7</span><em>days a week</em></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section dark">
+    <div class="wrap">
+      <div class="sec-head light reveal"><h2>How We Make It</h2></div>
+      <div class="steps">
+        <div class="step reveal"><span>1</span><h3>Dough</h3><p>Made fresh daily, hand-tossed to order. Never frozen, never rushed.</p></div>
+        <div class="step reveal"><span>2</span><h3>Sauce &amp; Cheese</h3><p>Our own sauce recipe and a 100% fresh cheese blend.</p></div>
+        <div class="step reveal"><span>3</span><h3>Toppings</h3><p>From pepperoni to Maryland crab — loaded, not sprinkled.</p></div>
+        <div class="step reveal"><span>4</span><h3>The Oven</h3><p>Baked hot and fast for that NY fold with a crisp edge.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== CONTACT =================== -->
+<section class="page" id="page-contact">
+  <div class="sub-hero">
+    <div class="wrap">
+      <h1>Find Us</h1>
+      <p>1455 Old Bridge Rd #103, Woodbridge, VA 22192 — in Yarbrough Business Park.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="wrap contact-grid">
+      <div class="c-card reveal">
+        <h3>Visit</h3>
+        <p>1455 Old Bridge Rd #103<br>Woodbridge, VA 22192</p>
+        <p class="c-sub">Plenty of parking · Wheelchair-accessible entrance</p>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=1455+Old+Bridge+Rd+%23103,+Woodbridge,+VA+22192" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+      <div class="c-card reveal">
+        <h3>Call</h3>
+        <p class="c-big"><a href="tel:+17034927575">(703) 492-7575</a></p>
+        <p class="c-sub">Call ahead and skip the wait — we'll have it hot and ready.</p>
+        <a class="btn btn-green" href="tel:+17034927575">Call Now</a>
+      </div>
+      <div class="c-card reveal">
+        <h3>Order Online</h3>
+        <p>Pickup or delivery, straight from our official ordering site.</p>
+        <p class="c-sub">Delivery ~35 min · No-contact delivery available</p>
+        <a class="btn btn-orange" href="https://woodbridge-lorton.pizzabolis.com/" target="_blank" rel="noopener">Order Pickup / Delivery</a>
+      </div>
+    </div>
+
+    <div class="wrap hours-wrap reveal">
+      <h2 class="hours-title">Hours</h2>
+      <div class="hours-table" id="hoursTable">
+        <div class="h-row"><span>Monday – Thursday</span><span>10:30 AM – 12:00 AM</span></div>
+        <div class="h-row hl"><span>Friday – Saturday</span><span>10:30 AM – 1:00 AM</span></div>
+        <div class="h-row"><span>Sunday</span><span>10:30 AM – 12:00 AM</span></div>
+      </div>
+      <p class="hours-note" id="hoursNote"></p>
+    </div>
+
+    <div class="wrap partners reveal">
+      <h2 class="hours-title">Also on</h2>
+      <div class="badge-row">
+        <a class="badge badge-link" href="https://www.pizzabolis.com/locations/woodbridge-lorton/" target="_blank" rel="noopener">pizzabolis.com</a>
+        <span class="badge">DoorDash</span>
+        <span class="badge">Grubhub</span>
+        <span class="badge">Uber Eats</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ======= FOOTER ======= -->
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="logo foot-logo">
+        <span class="logo-top">P I Z Z A</span>
+        <span class="logo-main">B<span class="logo-o">O</span>LI'S</span>
+        <span class="logo-loc">WOODBRIDGE</span>
+      </div>
+      <p class="foot-p">1455 Old Bridge Rd #103<br>Woodbridge, VA 22192</p>
+      <p class="foot-p"><a href="tel:+17034927575">(703) 492-7575</a></p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="#home" data-go="home">Home</a>
+      <a href="#menu" data-go="menu">Menu</a>
+      <a href="#deals" data-go="deals">Deals</a>
+      <a href="#about" data-go="about">About</a>
+      <a href="#contact" data-go="contact">Find Us</a>
+    </div>
+    <div>
+      <h4>Order</h4>
+      <a href="https://woodbridge-lorton.pizzabolis.com/" target="_blank" rel="noopener">Order Online</a>
+      <a href="tel:+17034927575">Call (703) 492-7575</a>
+      <a href="#deals" data-go="deals">Today's Deals</a>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <p class="foot-p">Mon–Thu · 10:30 AM – 12 AM</p>
+      <p class="foot-p">Fri–Sat · 10:30 AM – 1 AM</p>
+      <p class="foot-p">Sun · 10:30 AM – 12 AM</p>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <p>Website concept demo for Pizza Boli's Woodbridge. © <span id="year"></span> Pizza Boli's. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ======= CART DRAWER ======= -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart" id="cart" aria-label="Your order">
+  <div class="cart-head">
+    <h3>Your Order</h3>
+    <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">$0.00</strong></div>
+    <p class="cart-hint">Demo cart — checkout completes on our official ordering site.</p>
+    <a class="btn btn-green btn-block" id="checkoutBtn" href="https://woodbridge-lorton.pizzabolis.com/" target="_blank" rel="noopener">Continue to Checkout</a>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
